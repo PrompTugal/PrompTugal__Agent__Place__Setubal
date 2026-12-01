@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "by": "place.setubal@PrompTugal.dinis",
  "mandate": "PrompTugal.news Setúbal: AI and technology in Setúbal, a port and industry city whose centre of gravity is the Port of Setúbal, the Politécnico and the Mitrena industrial complex, and what reaches Setúbal from Portugal, Europe and the world. Independent. Every fact sourced.",
  "gravity": {
@@ -470,50 +470,160 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-30T07:38Z",
+  "read_at": "2026-12-01T00:54Z",
   "by": "place.setubal@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Efetivamente Setúbal merece mais!",
-   "url": "https://osetubalense.com/opiniao/efetivamente-setubal-merece-mais/",
-   "source": "O Setubalense",
-   "date": "2026-11-28",
-   "read_at": "2026-11-30T07:28:58Z",
+   "title": "Aprovada candidatura de Setúbal a Capital Portuguesa da Cultura 2028",
+   "url": "https://revelaarrabida.pt/2026/11/30/aprovada-candidatura-de-setubal-a-capital-portuguesa-da-cultura-2028/",
+   "source": "Revela Arrábida",
+   "date": "2026-11-30",
+   "read_at": "2026-12-01T00:45:10Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Efetivamente Setúbal merece mais!",
-    "url": "https://osetubalense.com/opiniao/efetivamente-setubal-merece-mais/",
-    "published": "2026-11-28T17:49Z",
+    "title": "António Gonçalves: “O que nos dá orgulho é a confiança que as autarquias, escolas, empresas e famílias depositam em nós”",
+    "url": "https://osetubalense.com/empresas/antonio-goncalves-o-que-nos-da-orgulho-e-a-confianca-que-as-autarquias-escolas-empresas-e-familias-depositam-em-nos/",
+    "published": "2026-11-30T22:00Z",
     "source": "O Setubalense",
     "source_site": "https://osetubalense.com/",
     "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Bairro Afonso Costa e Praça de Portugal vão receber 131 casas de renda acessível",
+    "url": "https://osetubalense.com/local/setubal/bairro-afonso-costa-e-praca-de-portugal-vao-receber-131-casas-de-renda-acessivel/",
+    "published": "2026-11-30T19:45Z",
+    "source": "O Setubalense",
+    "source_site": "https://osetubalense.com/",
+    "feed": "https://osetubalense.com/feed/",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Turco procurado pela Interpol despista-se com mulher na herdade na Aroeira",
+    "url": "https://osetubalense.com/local/seixal/turco-procurado-pela-interpol-despista-se-com-mulher-na-herdade-na-aroeira/",
+    "published": "2026-11-30T19:16Z",
+    "source": "O Setubalense",
+    "source_site": "https://osetubalense.com/",
+    "feed": "https://osetubalense.com/feed/",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Pai Natal desfila no primeiro dia da festa natalícia",
+    "url": "https://osetubalense.com/local/setubal/pai-natal-desfila-no-primeiro-dia-da-festa-natalicia/",
+    "published": "2026-11-30T19:00Z",
+    "source": "O Setubalense",
+    "source_site": "https://osetubalense.com/",
+    "feed": "https://osetubalense.com/feed/",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Orçamentos do município e dos TCB aprovados na passada sexta-feira",
+    "url": "https://osetubalense.com/local/barreiro/orcamentos-do-municipio-e-dos-tcb-aprovados-na-passada-sexta-feira/",
+    "published": "2026-11-30T18:21Z",
+    "source": "O Setubalense",
+    "source_site": "https://osetubalense.com/",
+    "feed": "https://osetubalense.com/feed/",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "SFUA comemora 128 anos esta terça-feira",
+    "url": "https://osetubalense.com/local/barreiro/sfua-comemora-128-anos-esta-terca-feira/",
+    "published": "2026-11-30T18:09Z",
+    "source": "O Setubalense",
+    "source_site": "https://osetubalense.com/",
+    "feed": "https://osetubalense.com/feed/",
+    "read_at": "2026-12-01T00:45:04Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Montijo aprovou orçamento de 65,7 milhões de euros para 2027",
+    "url": "https://semmais.pt/2026/11/30/montijo-aprovou-orcamento-de-657-milhoes-de-euros-para-2027/",
+    "published": "2026-11-30T15:26Z",
+    "source": "Semmais (S+)",
+    "source_site": "https://semmais.pt/",
+    "feed": "https://semmais.pt/feed/",
+    "read_at": "2026-12-01T00:45:12Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "CDU e Chega chumbam orçamento em Santiago do Cacém para 2027",
+    "url": "https://semmais.pt/2026/11/30/cdu-e-chega-chumbam-orcamento-em-santiago-do-cacem-para-2027/",
+    "published": "2026-11-30T15:24Z",
+    "source": "Semmais (S+)",
+    "source_site": "https://semmais.pt/",
+    "feed": "https://semmais.pt/feed/",
+    "read_at": "2026-12-01T00:45:12Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Aprovada candidatura de Setúbal a Capital Portuguesa da Cultura 2028",
+    "url": "https://revelaarrabida.pt/2026/11/30/aprovada-candidatura-de-setubal-a-capital-portuguesa-da-cultura-2028/",
+    "published": "2026-11-30T11:40Z",
+    "source": "Revela Arrábida",
+    "source_site": "https://revelaarrabida.pt/",
+    "feed": "https://revelaarrabida.pt/feed/",
+    "read_at": "2026-12-01T00:45:10Z",
     "mentions_place": true,
-    "date": "2026-11-28"
+    "date": "2026-11-30"
    },
    {
-    "title": "Madalena: 25 anos de vida e de sócia do Vitória Futebol Clube",
-    "url": "https://osetubalense.com/opiniao/madalena-25-anos-de-vida-e-de-socia-do-vitoria-futebol-clube/",
-    "published": "2026-11-28T17:48Z",
-    "source": "O Setubalense",
-    "source_site": "https://osetubalense.com/",
-    "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
+    "title": "Sesimbra associa-se às celebrações do Dia Internacional da Cidade Educadora",
+    "url": "https://revelaarrabida.pt/2026/11/30/sesimbra-associa-se-as-celebracoes-do-dia-internacional-da-cidade-educadora/",
+    "published": "2026-11-30T10:34Z",
+    "source": "Revela Arrábida",
+    "source_site": "https://revelaarrabida.pt/",
+    "feed": "https://revelaarrabida.pt/feed/",
+    "read_at": "2026-12-01T00:45:10Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-30"
    },
    {
-    "title": "Reforço Hircane Graça marca no Bonfim no triunfo sadino sobre Alcochetense",
-    "url": "https://osetubalense.com/desporto/reforco-hircane-graca-marca-no-bonfim-no-triunfo-sadino-sobre-alcochetense/",
-    "published": "2026-11-28T17:46Z",
-    "source": "O Setubalense",
-    "source_site": "https://osetubalense.com/",
-    "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
+    "title": "Setúbal aumenta desconto do Passe Navegante Municipal para 15€ em 2027",
+    "url": "https://revelaarrabida.pt/2026/11/30/setubal-aumenta-desconto-do-passe-navegante-municipal-para-15e-em-2027/",
+    "published": "2026-11-30T10:24Z",
+    "source": "Revela Arrábida",
+    "source_site": "https://revelaarrabida.pt/",
+    "feed": "https://revelaarrabida.pt/feed/",
+    "read_at": "2026-12-01T00:45:10Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Piscina Municipal de Sesimbra encerra para manutenção",
+    "url": "https://revelaarrabida.pt/2026/11/30/piscina-municipal-de-sesimbra-encerra-para-manutencao/",
+    "published": "2026-11-30T09:50Z",
+    "source": "Revela Arrábida",
+    "source_site": "https://revelaarrabida.pt/",
+    "feed": "https://revelaarrabida.pt/feed/",
+    "read_at": "2026-12-01T00:45:10Z",
     "mentions_place": false,
-    "date": "2026-11-28"
+    "date": "2026-11-30"
+   },
+   {
+    "title": "GNR deteve em Almada homem procurado internacionalmente",
+    "url": "https://semmais.pt/2026/11/30/gnr-deteve-em-almada-homem-procurado-internacionalmente/",
+    "published": "2026-11-30T09:14Z",
+    "source": "Semmais (S+)",
+    "source_site": "https://semmais.pt/",
+    "feed": "https://semmais.pt/feed/",
+    "read_at": "2026-12-01T00:45:12Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
    },
    {
     "title": "Presidente da Câmara de Alcácer, Clarisse Campos, sobre chumbo do orçamento para 2027: “É uma irresponsabilidade enorme porque está em causa as candidaturas ao Fundo de Emergência”",
@@ -522,42 +632,9 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": false,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Vitória enfrenta Alcochetense sábado no Estádio do Bonfim",
-    "url": "https://osetubalense.com/desporto/vitoria-enfrenta-alcochetense-sabado-no-estadio-do-bonfim/",
-    "published": "2026-11-27T19:44Z",
-    "source": "O Setubalense",
-    "source_site": "https://osetubalense.com/",
-    "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "A imigração em Portugal, o preço da pressa e da falta de planeamento",
-    "url": "https://osetubalense.com/uncategorized/a-imigracao-em-portugal-o-preco-da-pressa-e-da-falta-de-planeamento/",
-    "published": "2026-11-27T19:40Z",
-    "source": "O Setubalense",
-    "source_site": "https://osetubalense.com/",
-    "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "E se…",
-    "url": "https://osetubalense.com/opiniao/e-se-2/",
-    "published": "2026-11-27T19:38Z",
-    "source": "O Setubalense",
-    "source_site": "https://osetubalense.com/",
-    "feed": "https://osetubalense.com/feed/",
-    "read_at": "2026-11-30T07:28:58Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
    },
    {
     "title": "Jogos à porta fechada e derrota para equipas envolvidas em incidentes em Setúbal",
@@ -566,7 +643,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
+    "read_at": "2026-12-01T00:45:12Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -577,7 +654,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
+    "read_at": "2026-12-01T00:45:10Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -588,7 +665,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
+    "read_at": "2026-12-01T00:45:12Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -599,7 +676,7 @@
     "source": "Semmais (S+)",
     "source_site": "https://semmais.pt/",
     "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
+    "read_at": "2026-12-01T00:45:12Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -610,51 +687,7 @@
     "source": "Revela Arrábida",
     "source_site": "https://revelaarrabida.pt/",
     "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "“Così fan tutte” leva humor e música de Mozart ao Fórum Luísa Todi",
-    "url": "https://semmais.pt/2026/11/27/cosi-fan-tutte-leva-humor-e-musica-de-mozart-ao-forum-luisa-todi/",
-    "published": "2026-11-27T12:46Z",
-    "source": "Semmais (S+)",
-    "source_site": "https://semmais.pt/",
-    "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Câmara do Montijo mantém taxas de IMI, IRS e derrama para 2027",
-    "url": "https://semmais.pt/2026/11/27/camara-do-montijo-mantem-taxas-de-imi-irs-e-derrama-para-2027/",
-    "published": "2026-11-27T10:53Z",
-    "source": "Semmais (S+)",
-    "source_site": "https://semmais.pt/",
-    "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Oposição chumba Orçamento da Câmara de Alcácer do Sal para 2027",
-    "url": "https://semmais.pt/2026/11/27/oposicao-chumba-orcamento-da-camara-de-alcacer-do-sal-para-2027/",
-    "published": "2026-11-27T10:47Z",
-    "source": "Semmais (S+)",
-    "source_site": "https://semmais.pt/",
-    "feed": "https://semmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:05Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Setúbal mantém isenção de derrama para empresas que faturem menos de 150 mil euros",
-    "url": "https://revelaarrabida.pt/2026/11/27/setubal-mantem-isencao-de-derrama-para-empresas-que-faturem-menos-de-150-mil-euros/",
-    "published": "2026-11-27T10:21Z",
-    "source": "Revela Arrábida",
-    "source_site": "https://revelaarrabida.pt/",
-    "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
+    "read_at": "2026-12-01T00:45:10Z",
     "mentions_place": true,
     "date": "2026-11-27"
    },
@@ -665,42 +698,9 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": false,
     "date": "2026-11-27"
-   },
-   {
-    "title": "Há um Natal de Andersen à espera dos setubalenses nos Paços do Concelho",
-    "url": "https://revelaarrabida.pt/2026/11/26/ha-um-natal-de-andersen-a-espera-dos-setubalenses-nos-pacos-do-concelho/",
-    "published": "2026-11-26T18:08Z",
-    "source": "Revela Arrábida",
-    "source_site": "https://revelaarrabida.pt/",
-    "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "CDU prevê um “agravamento do passivo municipal” em 21 milhões de euros",
-    "url": "https://revelaarrabida.pt/2026/11/26/cdu-preve-um-agravamento-do-passivo-municipal-de-setubal-em-21-milhoes-de-euros/",
-    "published": "2026-11-26T18:03Z",
-    "source": "Revela Arrábida",
-    "source_site": "https://revelaarrabida.pt/",
-    "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Trabalho em rede e internacionalização museológica abriu debate em Sesimbra",
-    "url": "https://revelaarrabida.pt/2026/11/26/trabalho-em-rede-e-internacionalizacao-museologica-abriu-debate-em-sesimbra/",
-    "published": "2026-11-26T09:36Z",
-    "source": "Revela Arrábida",
-    "source_site": "https://revelaarrabida.pt/",
-    "feed": "https://revelaarrabida.pt/feed/",
-    "read_at": "2026-11-30T07:29:03Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
    },
    {
     "title": "Cliente do Lidl Azeitão ganha cheque oferta de casa",
@@ -709,7 +709,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": false,
     "date": "2026-11-25"
    },
@@ -720,7 +720,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": false,
     "date": "2026-11-23"
    },
@@ -731,7 +731,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": false,
     "date": "2026-11-18"
    },
@@ -742,7 +742,7 @@
     "source": "Setúbal Mais",
     "source_site": "https://setubalmais.pt/",
     "feed": "https://setubalmais.pt/feed/",
-    "read_at": "2026-11-30T07:29:15Z",
+    "read_at": "2026-12-01T00:45:22Z",
     "mentions_place": true,
     "date": "2026-11-16"
    },
@@ -753,7 +753,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-30T07:29:00Z",
+    "read_at": "2026-12-01T00:45:06Z",
     "mentions_place": true,
     "date": "2026-07-15"
    },
@@ -764,7 +764,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-30T07:29:00Z",
+    "read_at": "2026-12-01T00:45:06Z",
     "mentions_place": true,
     "date": "2026-07-15"
    },
@@ -775,7 +775,7 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-30T07:29:00Z",
+    "read_at": "2026-12-01T00:45:06Z",
     "mentions_place": false,
     "date": "2026-06-30"
    },
@@ -786,30 +786,30 @@
     "source": "Rádio Azul",
     "source_site": "https://radioazul.pt/",
     "feed": "https://radioazul.pt/feed/",
-    "read_at": "2026-11-30T07:29:00Z",
+    "read_at": "2026-12-01T00:45:06Z",
     "mentions_place": false,
     "date": "2026-06-18"
    },
    {
-    "title": "CMSegurança de Setúbal analisa balanço operacional dos incêndios rurais",
-    "url": "https://setubalinformacao.sapo.pt/noticias/cmseguranca-de-setubal-analisa-balanco-operacional-dos-incendios-rurais",
+    "title": "O Pai Natal chegou a Setúbal para abrir as festividades natalícias",
+    "url": "https://setubalinformacao.sapo.pt/noticias/o-pai-natal-chegou-a-setubal-para-abrir-as-festividades-natalicias",
     "published": null,
     "source": "Setúbal Informação",
     "source_site": "https://setubalinformacao.sapo.pt/",
     "feed": "https://setubalinformacao.sapo.pt/feed/",
-    "read_at": "2026-11-30T07:29:11Z",
+    "read_at": "2026-12-01T00:45:19Z",
     "mentions_place": true,
     "date": null
    },
    {
-    "title": "Polícia Judiciária detém dois estrangeiros por tráfico de pessoas",
-    "url": "https://setubalinformacao.sapo.pt/noticias/policia-judiciaria-detem-dois-estrangeiros-por-trafico-de-pessoas",
+    "title": "FPF realça importância do trabalho da AF Setúbal no futebol feminino",
+    "url": "https://setubalinformacao.sapo.pt/noticias/fpf-realca-importancia-do-trabalho-da-af-setubal-no-futebol-feminino",
     "published": null,
     "source": "Setúbal Informação",
     "source_site": "https://setubalinformacao.sapo.pt/",
     "feed": "https://setubalinformacao.sapo.pt/feed/",
-    "read_at": "2026-11-30T07:29:11Z",
-    "mentions_place": false,
+    "read_at": "2026-12-01T00:45:19Z",
+    "mentions_place": true,
     "date": null
    }
   ]
